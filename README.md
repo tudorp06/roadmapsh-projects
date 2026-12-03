@@ -20,6 +20,7 @@ These are learning projects, separate from the products I ship. They are my impl
 | [GitHub trending CLI](projects/github-trending-cli) | Finds recently created repositories with the most stars | Query parameters, date ranges, argparse, and API limits | [Brief](https://roadmap.sh/projects/github-trending-cli) |
 | [Task tracker CLI](projects/task-tracker-cli) | Adds, updates, lists, and marks tasks stored in JSON | CRUD, file persistence, identifiers, and timestamps | [Brief](https://roadmap.sh/projects/task-tracker) |
 | [URL shortener](projects/url-shortener) | Stores a URL behind a short code and redirects visitors | Flask routes, SQL, persistence, request validation, and redirects | [Brief](https://roadmap.sh/projects/url-shortening-service) |
+| [Blog post page](projects/blog-post-page) | Presents a personal article with semantic HTML and images | Article structure, navigation, figures, and CSS | [Brief](https://roadmap.sh/projects/blog-post-page) |
 
 ## Structure
 
@@ -31,6 +32,7 @@ projects/
   github-trending-cli/
   task-tracker-cli/
   url-shortener/
+  blog-post-page/
 assets/
 ```
 
